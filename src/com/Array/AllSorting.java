@@ -6,6 +6,7 @@ public class AllSorting {
 
     public static void main(String[] args){
         cyclicSort();
+
     }
     static void cyclicSort(){
         int[] arr=new int[]{3,5,2,1,4};
